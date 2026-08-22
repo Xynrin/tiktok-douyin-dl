@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-08-14T12:34:40Z",
+  "updated_at": "2026-08-23T00:00:00Z",
   "issue_url": "https://github.com/Francis-Xavier-code/tiktok-douyin-dl/issues",
   "download": {
-    "enabled": true,
-    "message": "下载功能恢复。",
+    "enabled": false,
+    "message": "下载功能已关闭。",
     "min_version": "1.7.0",
     "platforms": {
       "android": {
-        "enabled": true,
+        "enabled": false,
         "min_version": "2.0.0"
       }
     }
   },
-  "signature": "yeHccNzmvdQ0hrIiJcCH2k4xCNIAEzc32oW6E1r4uzEedvJCXbW6J0tpM66BHAyVfbwx9k/if5u7TptDN3y+CQ=="
+  "signature": "g6iCzPw7ArIwa2SVnHZfVA2el5uYvf2MLsVqmDOwzRkXx1JTq4vGnRP/9Sy+ffI/fYgBVFSKkS3dgCiIqZR5AQ=="
 }
